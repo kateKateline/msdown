@@ -1,0 +1,56 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build output
+/dist/
+/build/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies used by editors / package managers
+/.pnp/
+.pnp.js
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# VS Code
+.vscode/
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary folders
+temp/
+tmp/
+
+# Auth / credentials (sensitive files)
+/auth/
+auth/
+creds.json
+
+# Keys and certs
+*.key
+*.pem
+*.crt
+
+# Misc
+.cache/
+.parcel-cache/
+/.idea/
+
